@@ -29,7 +29,7 @@ A cloud-based, multi-region distributed system architecture was proposed to impr
 
 The following diagram illustrates the proposed cloud-based distributed system architecture, including user access, API management, service-oriented architecture, data storage, performance enhancements, and security components.
 
-![Proposed Cloud-Based Distributed System Architecture](diagrams/proposed-system-architecture.png)
+![Proposed Cloud-Based Distributed System Architecture](diagram.png)
 
 ### Key Architectural Components
 
