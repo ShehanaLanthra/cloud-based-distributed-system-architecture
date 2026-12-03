@@ -148,7 +148,7 @@ Through this project, I explored:
 
 The complete academic report is available in this repository.
 
-**Report:** `Global_Sports_Gear_Architecture_Report.pdf`
+**Report:** `CB016686 - DDS2.odt`
 
 ## Project Information
 
